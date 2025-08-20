@@ -1,0 +1,51 @@
+Python Assignment: Variables, Datatypes, Operators, Conditions, Dictionaries
+
+Q1: Variables & Datatypes
+
+1.  Create 5 variables representing a name, an age, a float value, a
+    boolean value, and a list of numbers.
+2.  Print each variable and its datatype using type().
+
+------------------------------------------------------------------------
+
+Q2: Operators
+
+1.  Create two variables x and y.
+2.  Perform Arithmetic Operators (+, -, *, /, %, //, **).
+3.  Perform Comparison Operators (==, !=, >, <, >=, <=).
+4.  Perform Logical Operators (and, or, not).
+
+------------------------------------------------------------------------
+
+Q3: Conditions (if/elif/else)
+
+1.  Write a program that takes a score as input.
+2.  If the score is:
+    -   >=90 print “A”
+    -   >=80 print “B”
+    -   >=70 print “C”
+    -   >=60 print “D”
+    -   <60 print “F”
+
+------------------------------------------------------------------------
+
+Q4: Dictionaries
+
+1.  Create a dictionary for a student with:
+    -   name
+    -   age
+    -   class
+    -   marks (as another dictionary: math, science, english).
+2.  Print the dictionary.
+3.  Calculate the average marks using sum()/len().
+
+------------------------------------------------------------------------
+
+Q5: Small Project (All-in-One)
+
+Create a small program that:
+1. Takes user input for name, age, and 3 subject marks.
+2. Store them in a dictionary.
+3. Calculate the total and average marks.
+4. Use conditions to determine the grade (A-F).
+5. Print all the student information in a clean format.

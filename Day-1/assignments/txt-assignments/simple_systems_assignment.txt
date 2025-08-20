@@ -1,0 +1,55 @@
+Q1: Even or Odd
+
+Write a program that asks the user to enter an integer number.
+
+If the number is even (% 2 == 0) print: "Even".
+
+Otherwise print: "Odd".
+
+Q2: Positive, Negative or Zero
+
+Write a program that asks the user to enter a number.
+
+If it is greater than 0 → print "Positive".
+
+If it is less than 0 → print "Negative".
+
+If it is 0 → print "Zero".
+
+Q3: Maximum of Three Numbers
+
+Ask the user to enter 3 numbers.
+
+Use if...elif...else to print the largest number.
+
+Q4: Grading System (Enhanced)
+
+Ask the user to enter a score.
+
+> \=90 → print "Excellent (A)"
+
+> \=75 → print "Very Good (B)"
+
+> \=60 → print "Good (C)"
+
+> \=50 → print "Pass (D)"
+
+<50 → print "Fail (F)"
+
+Q5: Leap Year Checker
+
+Ask the user to enter a year.
+
+If the year is divisible by 400 → print "Leap Year".
+
+If it is divisible by 4 but not divisible by 100 → print "Leap Year".
+
+Otherwise → print "Not a Leap Year".
+
+Q6: Login System (Mini Project)
+
+Create a program that asks the user to enter username and password.
+
+If username = "admin" and password = "1234" → print "Login successful".
+
+Otherwise → print "Invalid username or password".
